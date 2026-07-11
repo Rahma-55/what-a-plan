@@ -1,0 +1,11 @@
+{
+  "name": "Week Blocker",
+  "short_name": "WeekBlocker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F2F3F5",
+  "theme_color": "#14161B",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
